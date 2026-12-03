@@ -40,7 +40,7 @@
   <a href="https://github.com/vllm-project/semantic-router/pull/4478">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/pull-4478-dark.svg">
-      <img src="assets/pull-4478-light.svg" width="100%" alt="Pull request #4478, open: Chinese documentation locale">
+      <img src="assets/pull-4478-light.svg" width="100%" alt="Pull request #4478, merged: Chinese documentation locale">
     </picture>
   </a>
 </p>

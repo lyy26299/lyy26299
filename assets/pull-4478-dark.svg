@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" role="img" aria-label="Pull request #4478, open: Chinese documentation locale">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" role="img" aria-label="Pull request #4478, merged: Chinese documentation locale">
 <style>.sans{font-family:'Helvetica Neue',Helvetica,'Arial Nova',Arial,'Liberation Sans',sans-serif;font-weight:700}.serif{font-family:Didot,'Bodoni 72','Bodoni MT','Playfair Display','Sitka Banner','Sitka Display',Georgia,'Noto Serif','DejaVu Serif',serif;font-style:italic}.mono{font-family:ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}</style>
 <path d="M0 .5H1200" stroke="#f3ece2" stroke-opacity=".18"/>
-<g transform="translate(92 70) rotate(-7)"><rect x="-60" y="-25" width="120" height="50" rx="8" fill="none" stroke="#f3ece2" stroke-opacity=".5" stroke-width="2.5"/>
-<rect x="-54" y="-19" width="108" height="38" rx="4" fill="none" stroke="#f3ece2" stroke-opacity=".5" stroke-width="1"/>
-<text class="sans" x="3" y="8" font-size="22" letter-spacing="5" text-anchor="middle" fill="#f3ece2" fill-opacity=".62">OPEN</text></g>
-<text class="mono" x="212" y="48" font-size="17" letter-spacing="2" fill="#ff8a3d">#4478<tspan fill="#f3ece2" fill-opacity=".5"></tspan></text>
+<g transform="translate(92 70) rotate(-7)"><rect x="-80" y="-25" width="160" height="50" rx="8" fill="none" stroke="#ff8a3d" stroke-width="2.5"/>
+<rect x="-74" y="-19" width="148" height="38" rx="4" fill="none" stroke="#ff8a3d" stroke-width="1"/>
+<text class="sans" x="3" y="8" font-size="22" letter-spacing="5" text-anchor="middle" fill="#ff8a3d">MERGED</text></g>
+<text class="mono" x="212" y="48" font-size="17" letter-spacing="2" fill="#ff8a3d">#4478<tspan fill="#f3ece2" fill-opacity=".5"> · 2026-12-02</tspan></text>
 <text class="sans" x="210" y="100" font-size="44" letter-spacing="-1.2" fill="#f3ece2">Chinese documentation locale</text>
 <text class="mono" x="1128" y="77" font-size="14" letter-spacing="2" text-anchor="end" fill="#f3ece2" fill-opacity=".5">DOCS · I18N</text>
 <g transform="translate(1174 72)" fill="none"><circle r="21" stroke="#f3ece2" stroke-opacity=".28"/><path d="M-6 6 6-6M-3-6H6V3" stroke="#ff8a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>

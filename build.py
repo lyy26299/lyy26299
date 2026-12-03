@@ -59,7 +59,7 @@ ROUTER = {
 }
 PULLS = [
     {"number": 4505, "title": "MCP client lifecycle", "stamp": "MERGED", "when": "2026-10-12", "tags": "GO · MCP · CONCURRENCY"},
-    {"number": 4478, "title": "Chinese documentation locale", "stamp": "OPEN", "when": "", "tags": "DOCS · I18N"},
+    {"number": 4478, "title": "Chinese documentation locale", "stamp": "MERGED", "when": "2026-12-02", "tags": "DOCS · I18N"},
 ]
 
 # name, role and tags stay Latin, because CJK in an SVG falls back to a
